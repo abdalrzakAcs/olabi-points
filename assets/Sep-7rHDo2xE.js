@@ -1,0 +1,1 @@
+import{l as e}from"./src-B1mfbZ4P.js";function t(){return e(`span`,{class:`mx-2 inline-block h-3 w-px bg-line-strong align-middle`,"aria-hidden":`true`})}export{t};

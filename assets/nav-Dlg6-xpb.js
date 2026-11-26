@@ -1,0 +1,1 @@
+import{a as e}from"./src-B1mfbZ4P.js";function t(t){let[,n]=e();return()=>{window.history.length>1?window.history.back():n(t,{replace:!0})}}export{t};

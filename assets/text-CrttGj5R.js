@@ -1,0 +1,1 @@
+import{S as e,T as t,d as n}from"./src-B1mfbZ4P.js";function r(e){return e.replace(/ /g,`\xA0`)}function i(r,i=Date.now()){return(Date.parse(r)-i)/864e5>14?t(`missions.ends_on`,{date:n(r)}):t(`missions.ends`,{when:e(r)})}export{r as n,i as t};

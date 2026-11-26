@@ -1,0 +1,62 @@
+{
+  "id": "/olabi-points/",
+  "name": "نقاط العلبي",
+  "short_name": "نقاط العلبي",
+  "description": "بطاقة نقاط العلبي: نقطة مع كل شراء، تُستبدل بمشروب أو كيس بن أو هدية.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "/olabi-points/?source=app",
+  "scope": "/olabi-points/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F3F5F2",
+  "theme_color": "#F3F5F2",
+  "icons": [
+    {
+      "src": "/olabi-points/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/olabi-points/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/olabi-points/icons/maskable-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/olabi-points/icons/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "بطاقتي",
+      "url": "/olabi-points/card",
+      "icons": [
+        {
+          "src": "/olabi-points/icons/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "أدخل كود",
+      "url": "/olabi-points/code",
+      "icons": [
+        {
+          "src": "/olabi-points/icons/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    }
+  ]
+}
